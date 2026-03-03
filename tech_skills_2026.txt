@@ -1,0 +1,234 @@
+========================================================
+  ESSENTIAL SKILLS TO LAND A HIGH-TECH JOB IN 2026
+========================================================
+
+This document covers the most in-demand technical and soft skills
+evaluated by top tech companies (Google, Meta, OpenAI, Microsoft,
+Stripe, Nvidia, etc.) when hiring engineers, data scientists, and
+AI/ML professionals in 2026.
+
+--------------------------------------------------------
+SECTION 1: ARTIFICIAL INTELLIGENCE & MACHINE LEARNING
+--------------------------------------------------------
+
+- Large Language Models (LLMs): Understanding transformer architecture,
+  attention mechanisms, fine-tuning (LoRA, QLoRA), and prompt engineering
+  is mandatory for most AI roles. Familiarity with models like GPT-4,
+  Claude, Gemini, and Mistral is expected.
+
+- RAG (Retrieval-Augmented Generation): Building RAG pipelines using
+  vector databases (FAISS, Pinecone, Weaviate, Chroma) combined with
+  embedding models (OpenAI Ada, sentence-transformers) and LLMs is a
+  core 2026 skill. Companies use RAG to power internal knowledge bots,
+  customer support agents, and document Q&A systems.
+
+- AI Agents & Agentic Workflows: Using frameworks like LangChain,
+  LangGraph, CrewAI, and AutoGen to build multi-step AI agents that can
+  use tools, search the web, write code, and call APIs autonomously.
+
+- Vector Databases: Storing, indexing, and querying high-dimensional
+  embeddings using FAISS, Pinecone, Qdrant, or Chroma. Understanding
+  approximate nearest neighbor (ANN) search is a key differentiator.
+
+- MLOps & Model Deployment: Deploying ML models with FastAPI, serving
+  them via Docker containers, and monitoring them with tools like
+  MLflow, Weights & Biases (W&B), and Prometheus.
+
+- Computer Vision & Multimodal AI: Experience with vision-language
+  models (CLIP, LLaVA, GPT-4V) and image/video processing using
+  PyTorch and HuggingFace Transformers.
+
+- Evaluation & Guardrails: Using LLM evaluation frameworks (RAGAS,
+  DeepEval, TruLens) to measure RAG quality metrics like faithfulness,
+  answer relevance, and context precision. Implementing safety
+  guardrails using Guardrails AI or NeMo Guardrails.
+
+--------------------------------------------------------
+SECTION 2: CLOUD & INFRASTRUCTURE
+--------------------------------------------------------
+
+- Cloud Platforms: Proficiency in at least one major cloud provider is
+  required. AWS (SageMaker, Lambda, EC2, S3) is the most demanded,
+  followed by Google Cloud (Vertex AI, BigQuery, GKE) and Azure
+  (Azure OpenAI Service, AKS).
+
+- Containers & Orchestration: Docker and Kubernetes are non-negotiable
+  for senior roles. Understanding Helm charts, pod autoscaling, and
+  service meshes (Istio) is a strong advantage.
+
+- Infrastructure as Code (IaC): Terraform and Pulumi are used to
+  provision cloud infrastructure reproducibly. YAML-based configs
+  (Kubernetes manifests, GitHub Actions workflows) are everyday tasks.
+
+- Serverless & Edge Computing: Building event-driven functions with
+  AWS Lambda, Google Cloud Functions, or Cloudflare Workers. Edge AI
+  deployment using ONNX and TensorRT is growing fast.
+
+- CI/CD Pipelines: Setting up automated test-build-deploy pipelines
+  using GitHub Actions, GitLab CI, or CircleCI. Feature flags and
+  canary deployments are standard practices at top companies.
+
+--------------------------------------------------------
+SECTION 3: SOFTWARE ENGINEERING FUNDAMENTALS
+--------------------------------------------------------
+
+- Python (Advanced): Python remains the dominant language in 2026 for
+  AI/ML, data engineering, and backend APIs. Key libraries: FastAPI,
+  Pydantic, asyncio, NumPy, Pandas, and PyTorch.
+
+- System Design: Designing scalable distributed systems is tested in
+  senior interviews. Topics include: consistent hashing, CAP theorem,
+  message queues (Kafka, RabbitMQ), caching (Redis), and database
+  sharding.
+
+- APIs & Backend Development: Building RESTful and GraphQL APIs using
+  FastAPI (Python) or Node.js/Express. Understanding authentication
+  (OAuth2, JWT) and rate limiting is expected.
+
+- Data Structures & Algorithms (DSA): LeetCode-style problems are still
+  used in FAANG interviews. Focus on arrays, graphs, dynamic programming,
+  trees, and sliding window patterns. Aim for 150-200 problems solved.
+
+- Databases: SQL proficiency (PostgreSQL, MySQL) plus NoSQL experience
+  (MongoDB, DynamoDB, Redis). Understanding query optimization, indexing,
+  and ACID properties is essential.
+
+- Version Control & Collaboration: Git is table stakes. Understanding
+  branching strategies (GitFlow, trunk-based development), pull request
+  reviews, and semantic versioning is required.
+
+- TypeScript / JavaScript (Frontend/Full-Stack): React and Next.js remain
+  the dominant frontend stack. TypeScript is now the industry standard
+  over plain JavaScript.
+
+--------------------------------------------------------
+SECTION 4: DATA ENGINEERING & ANALYTICS
+--------------------------------------------------------
+
+- Data Pipelines & ETL: Building batch and streaming data pipelines
+  using Apache Spark, Apache Airflow, dbt, and Kafka. Data lakehouse
+  architectures (Delta Lake, Apache Iceberg) are widely adopted.
+
+- SQL & Analytical Thinking: Advanced SQL (window functions, CTEs,
+  query optimization) is tested in data and ML engineer interviews.
+  Tools: BigQuery, Snowflake, DuckDB.
+
+- Feature Engineering & Experimentation: Building feature stores
+  (Feast, Tecton) and running A/B tests with statistical rigor.
+  Understanding p-values, confidence intervals, and experiment design
+  is critical for product data science roles.
+
+--------------------------------------------------------
+SECTION 5: SECURITY & RESPONSIBLE AI
+--------------------------------------------------------
+
+- LLM Security: Awareness of prompt injection attacks, jailbreaks,
+  data poisoning, and model inversion. Implementing input/output
+  sanitization in AI pipelines is a growing requirement.
+
+- Data Privacy: Understanding GDPR, CCPA, and data anonymization
+  techniques (differential privacy, k-anonymity). Handling PII safely
+  in AI systems is a compliance requirement.
+
+- AI Ethics & Bias Mitigation: Auditing models for demographic bias,
+  fairness metrics, and explainability using SHAP, LIME, and Fairlearn.
+
+--------------------------------------------------------
+SECTION 6: SOFT SKILLS & PROFESSIONAL PRACTICES
+--------------------------------------------------------
+
+- Communication & Storytelling with Data: Top engineers explain
+  complex technical concepts to non-technical stakeholders. Data
+  visualization (Matplotlib, Plotly, Tableau) and clear writing matter.
+
+- System Thinking & Product Sense: Understanding how your code fits
+  into the broader product. Engineers who can speak to user impact,
+  business metrics, and tradeoffs are promoted faster.
+
+- Open Source Contribution: Active GitHub profile with contributions
+  to open source projects (HuggingFace, LangChain, PyTorch) signals
+  genuine passion and real-world collaboration skills.
+
+- Continuous Learning Mindset: The AI landscape changes every 90 days.
+  Following research papers (ArXiv), reading changelogs, and completing
+  courses (fast.ai, DeepLearning.AI, Coursera) on a regular cadence
+  is what separates top candidates.
+
+- Pair Programming & Code Reviews: Writing clean, documented, and
+  testable code. Participating in structured code reviews and giving
+  constructive feedback is a standard engineering practice.
+
+--------------------------------------------------------
+SECTION 7: MOST IN-DEMAND ROLES IN 2026
+--------------------------------------------------------
+
+- AI/ML Engineer: Median salary $185,000 - $280,000 (US). Requires
+  Python, PyTorch, LLM fine-tuning, RAG, MLOps, and cloud deployment.
+
+- Data Scientist (Applied): Median salary $145,000 - $210,000 (US).
+  Requires SQL, Python, statistics, experimentation, and ML modeling.
+
+- Backend/Platform Engineer: Median salary $160,000 - $240,000 (US).
+  Requires system design, distributed systems, API development, and
+  cloud infrastructure.
+
+- AI Product Engineer (Full-Stack AI): Median salary $170,000 - $250,000
+  (US). Requires LLM integration, React/Next.js, FastAPI, and product
+  thinking. The fastest-growing new role category in 2026.
+
+- Data Engineer: Median salary $140,000 - $200,000 (US). Requires
+  Spark, Kafka, Airflow, SQL, and cloud data warehouse expertise.
+
+- Security Engineer (AI Focus): Median salary $165,000 - $235,000 (US).
+  Requires LLM security, penetration testing, and compliance knowledge.
+
+--------------------------------------------------------
+SECTION 8: CERTIFICATIONS THAT ADD REAL VALUE IN 2026
+--------------------------------------------------------
+
+- AWS Certified Machine Learning Specialty
+- Google Professional Machine Learning Engineer
+- DeepLearning.AI TensorFlow Developer Certificate
+- Databricks Certified Associate Developer for Apache Spark
+- Kubernetes Administrator (CKA)
+- Certified Ethical Hacker (CEH) or OSCP (for security roles)
+- HuggingFace Course Completion (free, but widely recognized)
+
+--------------------------------------------------------
+SECTION 9: TOP TOOLS & FRAMEWORKS TO KNOW IN 2026
+--------------------------------------------------------
+
+AI/ML Stack:
+  - PyTorch, HuggingFace Transformers, sentence-transformers
+  - LangChain, LangGraph, LlamaIndex
+  - FAISS, Pinecone, Weaviate, Chroma (vector stores)
+  - OpenAI API, Anthropic Claude API, Groq API
+  - Ollama (local LLM serving), vLLM (production serving)
+  - RAGAS, DeepEval (RAG evaluation)
+
+Backend & API:
+  - FastAPI, Pydantic v2, Uvicorn
+  - PostgreSQL, Redis, MongoDB, DynamoDB
+  - Celery (task queues), Kafka (streaming)
+
+Frontend:
+  - React 19, Next.js 15, TypeScript
+  - Tailwind CSS, shadcn/ui
+
+DevOps & Cloud:
+  - Docker, Kubernetes, Helm
+  - GitHub Actions, Terraform
+  - AWS, GCP, Azure
+
+Data:
+  - Apache Spark, dbt, Apache Airflow
+  - Snowflake, BigQuery, DuckDB
+  - Pandas 2.0, Polars (faster alternative)
+
+Monitoring & Observability:
+  - Weights & Biases, MLflow
+  - Grafana, Prometheus, Langfuse (LLM tracing)
+
+========================================================
+END OF DOCUMENT - LAST UPDATED: 2026
+========================================================
